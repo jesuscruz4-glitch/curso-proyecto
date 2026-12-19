@@ -1,0 +1,40 @@
+.detail-page {
+  padding: 16;
+}
+
+.back-button {
+  background-color: #334155;
+  color: #ffffff;
+  margin-bottom: 16;
+  border-radius: 8;
+  text-align: left;
+  padding: 12;
+}
+
+.tip-detail {
+  background-color: #f8fafc;
+  border-radius: 12;
+  padding: 20;
+}
+
+.detail-title {
+  font-size: 22;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin-bottom: 10;
+}
+
+.detail-description {
+  color: #334155;
+  font-size: 16;
+}
+
+.android .tip-detail {
+  border-radius: 4;
+  background-color: #ecfdf5;
+}
+
+.ios .tip-detail {
+  border-radius: 16;
+  background-color: #eef2ff;
+}

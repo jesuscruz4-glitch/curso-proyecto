@@ -1,0 +1,21 @@
+<ActionBar [title]="activityName"></ActionBar>
+
+<ScrollView>
+  <StackLayout class="activity-page">
+    <Label [text]="activityName" class="activity-title" textWrap="true"></Label>
+    <Label
+      text="Aprendizajes de la actividad"
+      class="activity-subtitle"
+    ></Label>
+
+    <StackLayout
+      *ngFor="let tip of tips"
+      class="tip-card"
+      (tap)="openTip(tip)"
+    >
+      <Label [text]="tip.title" class="tip-title"></Label>
+      <Label [text]="tip.description" class="tip-description" textWrap="true"></Label>
+      <Label text="Ver detalle  ›" class="tip-link"></Label>
+    </StackLayout>
+  </StackLayout>
+</ScrollView>

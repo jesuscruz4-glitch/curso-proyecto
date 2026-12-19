@@ -1,0 +1,13 @@
+<ActionBar title="Detalle"></ActionBar>
+
+<StackLayout class="detail-container">
+  <Button text="← Volver" (tap)="goBack()" class="back-btn"></Button>
+
+  <StackLayout *ngIf="item" class="detail-card" [style.backgroundColor]="item.color">
+    <Label [text]="item.title" class="detail-title"></Label>
+    <Label [text]="'Categoría: ' + item.category" class="detail-category"></Label>
+    <Label [text]="item.description" class="detail-desc" textWrap="true"></Label>
+  </StackLayout>
+
+  <Label *ngIf="!item" text="Elemento no encontrado" class="not-found"></Label>
+</StackLayout>

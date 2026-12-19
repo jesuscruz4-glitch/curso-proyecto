@@ -1,0 +1,50 @@
+.activity-page {
+  padding: 16;
+}
+
+.activity-title {
+  font-size: 24;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 4;
+}
+
+.activity-subtitle {
+  color: #64748b;
+  margin-bottom: 16;
+}
+
+.tip-card {
+  background-color: #eff6ff;
+  border-radius: 12;
+  padding: 16;
+  margin-bottom: 10;
+}
+
+.tip-title {
+  font-size: 18;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin-bottom: 6;
+}
+
+.tip-description {
+  color: #334155;
+  font-size: 14;
+}
+
+.tip-link {
+  color: #2563eb;
+  margin-top: 10;
+  font-weight: bold;
+}
+
+.android .tip-card {
+  background-color: #ecfdf5;
+  border-radius: 4;
+}
+
+.ios .tip-card {
+  background-color: #eef2ff;
+  border-radius: 16;
+}

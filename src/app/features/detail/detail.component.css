@@ -1,0 +1,33 @@
+.detail-container {
+  padding: 16;
+}
+
+.back-btn {
+  background-color: #333;
+  color: #fff;
+  margin-bottom: 16;
+  border-radius: 8;
+}
+
+.detail-card {
+  padding: 24;
+  border-radius: 12;
+}
+
+.detail-title {
+  font-size: 24;
+  font-weight: bold;
+  color: #222;
+}
+
+.detail-category {
+  font-size: 16;
+  color: #444;
+  margin-top: 8;
+}
+
+.detail-desc {
+  font-size: 14;
+  color: #333;
+  margin-top: 12;
+}

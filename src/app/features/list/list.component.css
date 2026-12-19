@@ -1,0 +1,59 @@
+.search-bar {
+  margin: 8;
+  background-color: #f0f0f0;
+  border-radius: 8;
+}
+
+.validation-hint {
+  color: #d9534f;
+  font-size: 12;
+  margin: 0 12 8 12;
+}
+
+.list-view {
+  margin: 0 8;
+}
+
+.list-item {
+  padding: 12;
+  margin: 4 0;
+  border-radius: 10;
+}
+
+.item-title {
+  font-size: 16;
+  font-weight: bold;
+  color: #222;
+}
+
+.item-category {
+  font-size: 13;
+  color: #555;
+  margin-top: 4;
+}
+
+.category-btn {
+  background-color: #ffffff;
+  color: #333;
+  font-size: 12;
+  padding: 6 10;
+  border-radius: 6;
+  margin-right: 8;
+}
+
+.star-icon {
+  font-size: 22;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.star-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.android-platform-message {
+  margin: 6 12 0 12;
+  color: #16843b;
+  font-size: 12;
+  font-weight: bold;
+}

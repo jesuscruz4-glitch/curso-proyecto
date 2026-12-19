@@ -1,0 +1,62 @@
+<ActionBar title="Listado"></ActionBar>
+
+<GridLayout>
+  <StackLayout>
+    <Label
+      *ngIf="androidPlatformMessage"
+      [text]="androidPlatformMessage"
+      class="android-platform-message"
+    ></Label>
+
+    <SearchBar
+      [(ngModel)]="searchText"
+      #searchCtrl="ngModel"
+      [appMinLength]="2"
+      hint="Buscar elementos..."
+      class="search-bar"
+    ></SearchBar>
+
+    <Label
+      *ngIf="searchCtrl.errors?.minLength"
+      text="Ingresa al menos 2 caracteres"
+      class="validation-hint"
+    ></Label>
+
+    <PullToRefresh (refresh)="onRefresh($event)">
+      <ListView
+        [items]="filteredItems"
+        (itemTap)="onItemTap($event)"
+        class="list-view"
+      >
+        <ng-template let-item="item">
+          <FlexboxLayout
+            flexDirection="row"
+            justifyContent="space-between"
+            alignItems="center"
+            class="list-item"
+            [style.backgroundColor]="item.color"
+            (doubleTap)="onDoubleTap(item)"
+            (longPress)="onLongPress(item)"
+          >
+            <StackLayout flexDirection="column" flexGrow="1">
+              <Label [text]="item.title" class="item-title"></Label>
+              <Label [text]="'Categoría: ' + item.category" class="item-category"></Label>
+            </StackLayout>
+
+            <Button
+              text="Categoría"
+              (tap)="onChangeCategory(item, $event)"
+              class="category-btn"
+            ></Button>
+
+            <Label
+              text="★"
+              class="star-icon"
+              [class.rotated]="item.category !== 'Default'"
+            ></Label>
+          </FlexboxLayout>
+        </ng-template>
+      </ListView>
+    </PullToRefresh>
+  </StackLayout>
+</GridLayout>

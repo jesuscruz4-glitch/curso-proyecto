@@ -1,0 +1,38 @@
+<GridLayout rows="auto,*">
+  <ActionBar row="0" title="Curso NativeScript">
+    <ActionItem
+      ios.position="left"
+      android.position="actionBar"
+      text="☰"
+      (tap)="toggleDrawer()"
+    ></ActionItem>
+  </ActionBar>
+
+  <page-router-outlet row="1"></page-router-outlet>
+
+  <GridLayout
+    *ngIf="drawerOpen"
+    rowSpan="2"
+    rows="*"
+    class="drawer-overlay"
+  >
+    <GridLayout
+      columns="280,*"
+      rows="*"
+      class="drawer-layout"
+    >
+      <StackLayout col="0" class="side-drawer">
+        <StackLayout class="drawer-header">
+          <Image src="res://curso_icon" class="drawer-icon"></Image>
+          <Label text="Curso de desarrollo móvil" class="drawer-title"></Label>
+        </StackLayout>
+
+        <Button text="Listado" (tap)="navigate('/list')" class="drawer-item"></Button>
+        <Button text="Mi actividad" (tap)="navigate('/activity')" class="drawer-item"></Button>
+        <Button text="Cerrar menú" (tap)="toggleDrawer()" class="drawer-close"></Button>
+      </StackLayout>
+
+      <GridLayout col="1" (tap)="toggleDrawer()" class="drawer-backdrop"></GridLayout>
+    </GridLayout>
+  </GridLayout>
+</GridLayout>

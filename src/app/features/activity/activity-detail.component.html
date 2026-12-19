@@ -1,0 +1,12 @@
+<ActionBar title="Detalle de aprendizaje"></ActionBar>
+
+<StackLayout class="detail-page">
+  <Button text="← Volver" (tap)="goBack()" class="back-button"></Button>
+
+  <StackLayout *ngIf="tip" class="tip-detail">
+    <Label [text]="tip.title" class="detail-title"></Label>
+    <Label [text]="tip.description" textWrap="true" class="detail-description"></Label>
+  </StackLayout>
+
+  <Label *ngIf="!tip" text="Contenido no encontrado" class="not-found"></Label>
+</StackLayout>
