@@ -9,6 +9,7 @@
     "noEmitHelpers": true,
     "noEmitOnError": true,
     "skipLibCheck": true,
+    "types": ["jasmine"],
     "lib": ["ESNext", "dom"],
     "paths": {
       "~/*": ["./src/*"],

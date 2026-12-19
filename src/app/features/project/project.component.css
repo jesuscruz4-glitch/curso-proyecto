@@ -1,0 +1,67 @@
+.project-content {
+  padding: 16;
+}
+
+.section-title {
+  color: #1f2937;
+  font-size: 19;
+  font-weight: bold;
+  margin: 14 0 8;
+}
+
+.status-text,
+.help-text {
+  color: #4b5563;
+  font-size: 14;
+  margin: 4 0 8;
+}
+
+.field-label {
+  color: #374151;
+  font-size: 13;
+  font-weight: bold;
+  margin-top: 8;
+}
+
+.token-value {
+  background-color: #f3f4f6;
+  border-radius: 6;
+  color: #111827;
+  font-size: 12;
+  padding: 10;
+}
+
+.primary-button,
+.secondary-button {
+  border-radius: 8;
+  margin: 6 0;
+  padding: 10;
+}
+
+.primary-button {
+  background-color: #2563eb;
+  color: white;
+}
+
+.secondary-button {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+.captured-photo {
+  height: 260;
+  margin: 8 0;
+}
+
+.project-map {
+  height: 320;
+  margin: 8 0 20;
+}
+
+.toast-message {
+  background-color: #323232;
+  border-radius: 6;
+  color: white;
+  margin: 10 14 0;
+  padding: 12;
+}

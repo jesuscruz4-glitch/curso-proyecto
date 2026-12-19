@@ -3,6 +3,9 @@
   "main": "./src/main.ts",
   "version": "1.0.0",
   "private": true,
+  "scripts": {
+    "test:unit": "node -e \"require('fs').mkdirSync('reports/junit', { recursive: true })\" && esbuild src/tests/project.reducer.spec.ts --bundle --platform=browser --target=es2020 --outfile=reports/junit/project-tests.js && karma start karma.conf.js --single-run"
+  },
   "dependencies": {
     "@angular/animations": "~22.0.0",
     "@angular/common": "~22.0.0",
@@ -13,8 +16,14 @@
     "@angular/platform-browser-dynamic": "~22.0.0",
     "@angular/router": "~22.0.0",
     "@nativescript/angular": "~22.0.0",
+    "@nativescript/camera": "^7.0.0",
     "@nativescript/core": "~9.1.0",
+    "@nativescript/firebase-core": "^5.1.0",
+    "@nativescript/firebase-messaging": "^5.1.0",
+    "@nativescript/google-maps": "^1.8.0",
+    "@nativescript/social-share": "^2.3.0",
     "@nstudio/nativescript-pulltorefresh": "^3.0.1",
+    "redux": "^5.0.1",
     "rxjs": "~7.8.0",
     "zone.js": "~0.16.0"
   },
@@ -26,7 +35,17 @@
     "@nativescript/types": "~9.0.0",
     "@nativescript/webpack": "~5.0.25",
     "@ngtools/webpack": "~22.0.0",
+    "@types/jasmine": "^7.0.0",
+    "esbuild": "^0.28.2",
+    "jasmine-core": "^5.13.0",
+    "jsdom": "^23.2.0",
+    "karma": "^6.4.4",
+    "karma-jasmine": "^5.1.0",
+    "karma-jsdom-launcher": "^16.0.0",
+    "karma-junit-reporter": "^2.0.1",
+    "karma-webpack": "^5.0.1",
     "tailwindcss": "~3.4.0",
+    "ts-loader": "^9.6.2",
     "typescript": "~6.0.0"
   },
   "allowScripts": {

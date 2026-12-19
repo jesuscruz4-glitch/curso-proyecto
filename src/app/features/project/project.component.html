@@ -1,0 +1,65 @@
+<ActionBar title="Proyecto 4"></ActionBar>
+
+<GridLayout rows="auto,*">
+  <Label
+    *ngIf="toastMessage"
+    row="0"
+    [text]="toastMessage"
+    class="toast-message"
+    textWrap="true"
+  ></Label>
+
+  <ScrollView row="1">
+    <StackLayout class="project-content">
+      <Label text="Capacidades nativas del dispositivo" class="section-title"></Label>
+      <Label [text]="firebaseStatus" class="status-text" textWrap="true"></Label>
+      <Label text="Token FCM asignado a este dispositivo:" class="field-label"></Label>
+      <Label [text]="token" class="token-value" textWrap="true"></Label>
+
+      <Label text="Notificaciones" class="section-title"></Label>
+      <Label
+        text="Envía una notificación desde Firebase Console al token mostrado. Cuando la app esté en primer plano, aparecerá aquí como toast."
+        class="help-text"
+        textWrap="true"
+      ></Label>
+
+      <Label text="Compartir contenido" class="section-title"></Label>
+      <Button
+        text="Compartir texto"
+        (tap)="shareProjectText()"
+        class="primary-button"
+      ></Button>
+      <Button
+        text="Tomar foto con la cámara"
+        (tap)="takePhoto()"
+        class="secondary-button"
+      ></Button>
+      <Image
+        *ngIf="photo"
+        [src]="photo"
+        stretch="aspectFit"
+        class="captured-photo"
+      ></Image>
+      <Button
+        text="Compartir foto capturada"
+        (tap)="sharePhoto()"
+        class="secondary-button"
+      ></Button>
+      <Label [text]="'Fotos tomadas: ' + photosTaken" class="help-text"></Label>
+
+      <Label text="Google Maps" class="section-title"></Label>
+      <Label
+        text="Mapa con marcador de ejemplo en Ciudad de México. Reemplaza la API key de configuración por una key de tu proyecto de Google Cloud."
+        class="help-text"
+        textWrap="true"
+      ></Label>
+      <MapView
+        [lat]="19.4326"
+        [lng]="-99.1332"
+        [zoom]="12"
+        (ready)="onMapReady($event)"
+        class="project-map"
+      ></MapView>
+    </StackLayout>
+  </ScrollView>
+</GridLayout>

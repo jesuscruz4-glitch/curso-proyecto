@@ -20,6 +20,12 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>1.0.0</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Se necesita la cámara para tomar una foto y compartirla desde Proyecto 4.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Se necesita acceso a Fotos para guardar la imagen tomada desde Proyecto 4.</string>
+	<key>TNSGoogleMapsAPIKey</key>
+	<string>REEMPLAZA_CON_TU_API_KEY_DE_GOOGLE_MAPS</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
